@@ -1,0 +1,16 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# 發佈設定
+**/Properties/PublishProfiles/
+
+# Vue / Node
+node_modules/
+dist/
+
+# 其他
+*.log
